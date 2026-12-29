@@ -15,21 +15,7 @@ Full-Stack Developer | Software Development
   </a>
 </p>
 
----
 
-## About Me
-
-I'm a passionate Full-Stack Developer from Morocco,
-interested in software engineering, web development
-and mobile application development.
-
-- Developing web and mobile applications.
-- Exploring software architecture and design patterns.
-- Learning Artificial Intelligence and Machine Learning.
-- Interested in clean code, REST APIs and microservices.
-- Continuously improving my technical skills.
-
----
 
 ## Technical Skills
 
@@ -69,20 +55,7 @@ and mobile application development.
   <img src="https://skillicons.dev/icons?i=docker,git,github,postman,rabbitmq,vscode"/>
 </p>
 
----
 
-## Areas of Interest
-
-- Software Architecture
-- RESTful API Development
-- Microservices Architecture
-- Object-Oriented Programming
-- SOLID Principles & Design Patterns
-- Artificial Intelligence & Machine Learning
-
----
-
-## GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=abdellah-chaibi&theme=github-dark-blue&hide_border=true"/>
